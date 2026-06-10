@@ -1,0 +1,13 @@
+let name="Umutozo Edouige";
+let age=16;
+let city=["Nothern","Gicumbi","Rutare"];
+let school;
+let isStudent=true;
+let isMarried=false;
+console.log("My name is"+name+" and I am "+age+"years old.I live in "+city[0]+","+city[1]+","+city[2]+". I am a student:"+isStudent+".I am married:"+isMarried+".");
+console.log(typeof(name));
+console.log(typeof(age));
+console.log(typeof(city));
+console.log(typeof(school));
+console.log(typeof(isStudent));
+console.log(typeof(isMarried));

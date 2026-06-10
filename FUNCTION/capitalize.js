@@ -1,0 +1,1 @@
+console.log(capitalizeWords("hello world"));

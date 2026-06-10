@@ -1,0 +1,11 @@
+let str1="Hello";
+let str2="World";
+let str3="It's a beautiful day!";
+let str4='He said,"JavaScript is awesome!"';
+console.log(str1+"+str2");
+console.log(str3);
+console.log(str4);
+console.log("the length of str1 is:"+str1.length);
+console.log("the length of str2 is:"+str2.length);
+console.log("the length of str3 is:"+str3.length);
+console.log("the length of str4 is:"+str4.length);
